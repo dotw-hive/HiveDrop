@@ -37,7 +37,7 @@ Hive's short-form platforms — PeakD Snaps, InLeo Threads, and Ecency Waves —
 
 HiveDrop is a single HTML file. There is no install.
 
-1. Download `hivedrop.html`
+1. Download `index.html`
 2. Serve it from any static host — GitHub Pages, Netlify, Cloudflare Pages, or a local server like XAMPP
 3. Open it in a Chromium-based browser with the [Hive Keychain](https://chrome.google.com/webstore/detail/hive-keychain/jcacnejopjdphbnjgfaaobbfafkihpep) extension installed
 4. Select your platform, write your post, enter your Hive username, and hit **Drop it**
